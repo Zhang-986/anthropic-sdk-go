@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.48.1 (2026-06-06)
+
+Full Changelog: [v1.48.0...v1.48.1](https://github.com/anthropics/anthropic-sdk-go/compare/v1.48.0...v1.48.1)
+
+### Bug Fixes
+
+* 3p middleware ordering ([#38](https://github.com/anthropics/anthropic-sdk-go/issues/38)) ([8f47086](https://github.com/anthropics/anthropic-sdk-go/commit/8f47086cb6094c7c6ba06a7b9d94d56ead5ba295))
+
 ## 1.48.0 (2026-06-06)
 
 Full Changelog: [v1.47.0...v1.48.0](https://github.com/anthropics/anthropic-sdk-go/compare/v1.47.0...v1.48.0)
